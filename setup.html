@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>High Desert, Quick Setup</title>
+  <meta name="theme-color" content="#0b0b0f" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Back to site">
+      <img class="brand-mark" src="assets/hd_icon_round.png" alt="" />
+      <span class="brand-name">High Desert</span>
+    </a>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2>Quick Setup</h2>
+        <p class="muted">Paste your details once, hit save, and the site updates automatically. No code edits.</p>
+      </div>
+
+      <div class="book-card" style="max-width:760px">
+        <form id="setupForm" class="grid" style="gap:14px">
+          <label class="muted">Phone (digits only)
+            <input id="phone" required placeholder="5055551234" style="width:100%;padding:14px;border-radius:12px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.04);color:#f4f5fb" />
+          </label>
+
+          <label class="muted">Email
+            <input id="email" required placeholder="hello@highdesertautospa.com" style="width:100%;padding:14px;border-radius:12px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.04);color:#f4f5fb" />
+          </label>
+
+          <label class="muted">Service area
+            <input id="area" required placeholder="High Desert and surrounding neighborhoods" style="width:100%;padding:14px;border-radius:12px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.04);color:#f4f5fb" />
+          </label>
+
+          <label class="muted">Calendly link
+            <input id="calendly" required placeholder="https://calendly.com/yourname/auto-spa" style="width:100%;padding:14px;border-radius:12px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.04);color:#f4f5fb" />
+          </label>
+
+
+          <label class="muted">Crisp Website ID (for website chat)
+            <input id="crisp" placeholder="xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx" style="width:100%;padding:14px;border-radius:12px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.04);color:#f4f5fb" />
+          </label>
+
+          <div style="display:flex;gap:10px;flex-wrap:wrap">
+            <button class="btn primary" type="submit">Save and update site</button>
+            <a class="btn ghost" href="index.html">View site</a>
+          </div>
+
+          <p class="tiny muted" id="status"></p>
+        </form>
+      </div>
+    </div>
+  </main>
+
+<script>
+  const keys = { phone: "hd_phone", email: "hd_email", area: "hd_area", calendly: "hd_calendly", crisp: "hd_crisp_id" };
+  const phone = document.getElementById("phone");
+  const email = document.getElementById("email");
+  const area = document.getElementById("area");
+  const calendly = document.getElementById("calendly");
+  const crisp = document.getElementById("crisp");
+  const status = document.getElementById("status");
+
+  phone.value = localStorage.getItem(keys.phone) || "";
+  email.value = localStorage.getItem(keys.email) || "";
+  area.value = localStorage.getItem(keys.area) || "";
+  calendly.value = localStorage.getItem(keys.calendly) || "";
+  crisp.value = localStorage.getItem(keys.crisp) || "";
+
+  document.getElementById("setupForm").addEventListener("submit", (e) => {
+    e.preventDefault();
+    localStorage.setItem(keys.phone, (phone.value || "").trim());
+    localStorage.setItem(keys.email, (email.value || "").trim());
+    localStorage.setItem(keys.area, (area.value || "").trim());
+    localStorage.setItem(keys.calendly, (calendly.value || "").trim());
+    localStorage.setItem(keys.crisp, (crisp.value || "").trim());
+    status.textContent = "Saved. Open the site and hard refresh (Ctrl + Shift + R).";
+  });
+</script>
+</body>
+</html>

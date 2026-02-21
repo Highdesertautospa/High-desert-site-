@@ -1,0 +1,503 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>High Desert | Auto Spa Division, Luxury Mobile Detailing</title>
+  <meta name="description" content="High Desert Auto Spa, a High Desert division. Luxury mobile detailing with efficient, reliable, white-glove service." />
+  <meta name="theme-color" content="#0b0b0f" />
+  <link rel="icon" href="assets/favicon.png" type="image/png" />
+  <link rel="preload" href="styles.css" as="style" />
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+
+  <!-- Crisp Chat (set id in setup.html) -->
+  <script>
+    (function () {
+      try {
+        var id = "";
+        try { id = localStorage.getItem("hd_crisp_id") || ""; } catch(e) {}
+        if (!id && window.CONFIG && (CONFIG.crispWebsiteId || CONFIG.crispId)) id = (CONFIG.crispWebsiteId || CONFIG.crispId);
+        if (!id) return;
+        window.$crisp = window.$crisp || [];
+        window.CRISP_WEBSITE_ID = id;
+        var d = document;
+        var s = d.createElement("script");
+        s.src = "https://client.crisp.chat/l.js";
+        s.async = 1;
+        d.getElementsByTagName("head")[0].appendChild(s);
+      } catch (e) {}
+    })();
+  </script>
+
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="High Desert home">
+      <img class="brand-mark" src="assets/hd_icon_round.png" alt="" />
+      <span class="brand-name">High Desert</span>
+    </a>
+
+    <nav class="site-nav" aria-label="Primary">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+        <span class="sr-only">Open menu</span>
+        <span class="bars" aria-hidden="true"></span>
+      </button>
+      <div id="nav-links" class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#pricing">Pricing</a> <a href="#testimonials">Proof</a>
+        <a href="#faq">FAQ</a>
+        <a class="nav-cta" href="#book" id="navBook">Book</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="kicker">Luxury, efficient, reliable.  Auto Spa Division.</p>
+          <h1>Your car gets a reset button.</h1>
+          <p class="subhead" style="margin-top:6px"><strong>Auto Spa Division</strong>  mobile detailing now, expanding into aviation and marine care.</p>
+          <p class="subhead">
+            We bring the auto spa to you, so your driveway becomes the detail bay.
+            Clean. Protected. Ready to turn heads.
+          </p>
+
+          <div class="cta-row">
+            <a class="btn primary" id="btnBookTop" href="#book">Book a detail</a>
+            <a class="btn ghost" id="btnTextTop" href="#" data-action="text">Text for a quote</a>
+          </div>
+
+          <div class="trust-row">
+            <div class="trust-chip">Insured</div>
+            <div class="trust-chip">On-time arrivals</div>
+            <div class="trust-chip">Premium products</div>
+            <div class="trust-chip">White-glove finish</div>
+          </div>
+        </div>
+
+        <div class="hero-card" role="region" aria-label="Quick details">
+          <div class="hero-card-top">
+            <h3>Mobile service area</h3>
+            <p class="muted" id="serviceArea">High Desert and surrounding neighborhoods</p>
+          </div>
+
+          <div class="hero-card-mid">
+            <h3>Typical turnaround</h3>
+            <p class="muted">Most vehicles: <strong>2 to 4 hours</strong></p>
+
+            <h3>Best for</h3>
+            <ul class="checklist">
+              <li>Busy professionals</li>
+              <li>Luxury and performance cars</li>
+              <li>Families who want the “new car” feel back</li>
+              <li>Anyone who hates waiting at a shop</li>
+            </ul>
+          </div>
+
+          <div class="hero-card-bottom">
+            <a class="btn small primary" href="#book" id="btnSeeAvailability">See availability</a>
+            <a class="btn small ghost" id="btnCallTop" href="#" data-action="call">Call</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-bg" aria-hidden="true"></div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head">
+          <h2>Services</h2>
+          <p class="muted">Pick the level, we handle the rest. Every package is built to protect your time and your paint.</p>
+        </div>
+
+        <div class="grid cards">
+          <article class="card">
+            <h3>Maintenance Detail</h3>
+            <p class="muted">For already-clean vehicles that need consistent, crisp upkeep.</p>
+            <ul class="bullets">
+              <li>Hand wash + safe dry</li>
+              <li>Wheels and tires cleaned</li>
+              <li>Interior quick refresh</li>
+              <li>Windows spotless</li>
+            </ul>
+            <p class="note">Ideal cadence: every 2 to 4 weeks</p>
+          </article>
+
+          <article class="card">
+            <h3>Deep Clean Interior</h3>
+            <p class="muted">Gets the grime out of the seams, the smell out of the cabin.</p>
+            <ul class="bullets">
+              <li>Vacuum + compressed air blowout</li>
+              <li>Steam and extraction where needed</li>
+              <li>Leather and plastics conditioned</li>
+              <li>Odor neutralization</li>
+            </ul>
+            <p class="note">Perfect after road trips or kid season</p>
+          </article>
+
+          <article class="card">
+            <h3>Full Detail</h3>
+            <p class="muted">The full “auto spa” reset, inside and out.</p>
+            <ul class="bullets">
+              <li>Decon wash + iron removal (as needed)</li>
+              <li>Interior deep clean</li>
+              <li>Trim dressed, tires gelled</li>
+              <li>Protection applied</li>
+            </ul>
+            <p class="note">Most popular</p>
+          </article>
+
+          <article class="card">
+            <h3>Ceramic Seal + Protection</h3>
+            <p class="muted">Glassy shine, easier washes, and stronger protection.</p>
+            <ul class="bullets">
+              <li>Paint prep and cleanse</li>
+              <li>High-quality sealant or ceramic coating options</li>
+              <li>Hydrophobic finish</li>
+              <li>Maintenance plan available</li>
+            </ul>
+            <p class="note">Great for black paint and daily drivers</p>
+          </article>
+
+          <article class="card">
+            <h3>Paint Enhancement</h3>
+            <p class="muted">Cuts the haze, tightens the reflections, makes paint look expensive again.</p>
+            <ul class="bullets">
+              <li>Light correction to reduce swirls</li>
+              <li>Refined gloss</li>
+              <li>Protection applied</li>
+              <li>Before and after photos</li>
+            </ul>
+            <p class="note">Ask about multi-step correction</p>
+          </article>
+
+          <article class="card">
+            <h3>Fleet and Business</h3>
+            <p class="muted">Keep your vehicles sharp. Consistent service, easy scheduling, clean invoices.</p>
+            <ul class="bullets">
+              <li>Maintenance rotations</li>
+              <li>Priority scheduling</li>
+              <li>Multi-vehicle discounts</li>
+              <li>On-site service</li>
+            </ul>
+            <p class="note">Perfect for realtors, brokers, and contractors</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="pricing">
+      <div class="container">
+        <div class="section-head">
+          <h2>Pricing</h2>
+          <p class="muted">
+            Simple “starting at” pricing. Final quote depends on vehicle size and condition.
+            You will know the number before we start.
+          </p>
+        </div>
+
+        <div class="grid pricing">
+          <div class="price-card">
+            <h3>Maintenance Detail</h3>
+            <p class="price"><span class="dollar">$</span><span class="amount">129</span><span class="suffix">+</span></p>
+            <p class="muted">Fast, clean, consistent.</p>
+            <ul>
+              <li>Small / midsize vehicles</li>
+              <li>Add-ons available</li>
+              <li>Great for recurring clients</li>
+            </ul>
+            <a class="btn primary" href="#book" id="navBook">Book</a>
+          </div>
+
+          <div class="price-card featured" aria-label="Most popular package">
+            <div class="badge">Most Popular</div>
+            <h3>Full Detail</h3>
+            <p class="price"><span class="dollar">$</span><span class="amount">249</span><span class="suffix">+</span></p>
+            <p class="muted">The “new car” feeling.</p>
+            <ul>
+              <li>Inside + outside reset</li>
+              <li>Protection included</li>
+              <li>Before and after photos</li>
+            </ul>
+            <a class="btn primary" href="#book" id="btnCheckAvailability">Check availability</a>
+          </div>
+
+          <div class="price-card">
+            <h3>Ceramic Protection</h3>
+            <p class="price"><span class="dollar">$</span><span class="amount">399</span><span class="suffix">+</span></p>
+            <p class="muted">Gloss, defense, less washing pain.</p>
+            <ul>
+              <li>Paint prep included</li>
+              <li>Upgrades available</li>
+              <li>Maintenance plan</li>
+            </ul>
+            <a class="btn primary" href="#book">Get a quote</a>
+          </div>
+        </div>
+
+        <div class="callout">
+          <p><strong>Add-ons:</strong> pet hair removal, engine bay, headlight restoration, shampoo/extraction, ozone odor treatment.</p>
+          <p class="muted">Want a simple quote? Text a photo of the interior + exterior and your vehicle year/make/model.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="results">
+      <div class="container">
+        <div class="section-head">
+          <h2>Results that feel unfair</h2>
+          <p class="muted"></p>
+        </div>
+
+        <div class="gallery" id="gallery" aria-label="Before and after gallery">
+          </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="testimonials">
+      <div class="container">
+        <div class="section-head">
+          <h2>Proof</h2>
+          <p class="muted">
+            Luxury clients do not buy words. They buy certainty. These are real results, real finishes, and the kind of service that gets you booking the next appointment.
+          </p>
+        </div>
+
+        <div class="grid testi-grid">
+
+          <article class="testi-card">
+            <img src="assets/testimonials/t1.jpg" alt="Detailing result photo" loading="lazy" />
+            <div class="testi-body">
+              <h3>White glove finish</h3>
+              <p class="muted">That clean, glassy look that makes people think you bought a new car.</p>
+              <p class="quote">“I walked outside and just smiled. It looked showroom, not ‘pretty good.’”</p>
+              <p class="who">Michael R., Classic Chevy</p>
+            </div>
+          </article>
+
+
+          <article class="testi-card">
+            <img src="assets/testimonials/t2.jpg" alt="Detailing result photo" loading="lazy" />
+            <div class="testi-body">
+              <h3>Fast quote, fast booking</h3>
+              <p class="muted">Send photos, get a number, lock a time. No back and forth, no guessing.</p>
+              <p class="quote">“Texted pics, got a quote in minutes, booked same day.”</p>
+              <p class="who">Jasmine L., Toyota Tacoma</p>
+            </div>
+          </article>
+
+
+          <article class="testi-card">
+            <img src="assets/testimonials/t3.jpg" alt="Detailing result photo" loading="lazy" />
+            <div class="testi-body">
+              <h3>Paint that pops</h3>
+              <p class="muted">Swirls down, reflections up. Clean lines, crisp shine, zero streaks.</p>
+              <p class="quote">“The reflections were insane. It looked like wet paint.”</p>
+              <p class="who">Anthony P., Mustang GT</p>
+            </div>
+          </article>
+
+
+          <article class="testi-card">
+            <img src="assets/testimonials/t4.jpg" alt="Detailing result photo" loading="lazy" />
+            <div class="testi-body">
+              <h3>Interior reset</h3>
+              <p class="muted">Seats, seams, cupholders, vents. The places grime loves to hide, we evict it.</p>
+              <p class="quote">“The inside was a disaster. Now it smells clean and feels new.”</p>
+              <p class="who">Sofia M., Interior Reset</p>
+            </div>
+          </article>
+
+
+          <article class="testi-card">
+            <img src="assets/testimonials/t5.jpg" alt="Detailing result photo" loading="lazy" />
+            <div class="testi-body">
+              <h3>Cabin refresh, truck edition</h3>
+              <p class="muted">Daily driver grit, dust, and spills, gone. Clean cabin, calm drive.</p>
+              <p class="quote">“It felt like a different truck. Clean, not perfumed.”</p>
+              <p class="who">Daniel K., Tacoma Interior</p>
+            </div>
+          </article>
+
+
+          <article class="testi-card">
+            <img src="assets/testimonials/t6.jpg" alt="Detailing result photo" loading="lazy" />
+            <div class="testi-body">
+              <h3>Truck ready, job ready</h3>
+              <p class="muted">Work trucks cleaned without wasting your workday. We come to you.</p>
+              <p class="quote">“Looked professional again. Clients noticed.”</p>
+              <p class="who">Erica S., F-150 Detail</p>
+            </div>
+          </article>
+
+
+          <article class="testi-card">
+            <img src="assets/testimonials/t7.jpg" alt="Detailing result photo" loading="lazy" />
+            <div class="testi-body">
+              <h3>Business fleet standard</h3>
+              <p class="muted">Consistent results, easy scheduling, clean invoices. Keep the whole fleet sharp.</p>
+              <p class="quote">“Reliable, on time, and the finish is consistent every visit.”</p>
+              <p class="who">Chris T., Business Client</p>
+            </div>
+          </article>
+
+</div>
+
+        <div class="testi-cta">
+          <div class="cta-left">
+            <h3>Ready to book?</h3>
+            <p class="muted">Text photos for a fast quote, or lock a time on the calendar.</p>
+          </div>
+          <div class="cta-right">
+            <a class="btn primary" href="#book" id="btnBookProof">Book now</a>
+            <a class="btn ghost" href="#" data-action="text">Text for a quote</a>
+            <a class="btn ghost" href="#" data-action="calendly" id="btnCalendlyProof">Open Calendly</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <h2>FAQ</h2>
+          <p class="muted">Quick answers, so you can book without thinking too hard.</p>
+        </div>
+
+        <div class="faq">
+          <details>
+            <summary>Do you bring your own water and power?</summary>
+            <div class="faq-body">
+              <p>Most of the time, yes. If your location has easy access, we can also use yours. We confirm when you book.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>How long does it take?</summary>
+            <div class="faq-body">
+              <p>Maintenance details are usually 1.5 to 2.5 hours. Full details are typically 2 to 4 hours. Paint correction and ceramic takes longer.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>What do you need from me?</summary>
+            <div class="faq-body">
+              <p>A place to park, and access to the vehicle. That is it. If you have pets or valuables inside, please remove what you can.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Do you handle luxury and exotic vehicles?</summary>
+            <div class="faq-body">
+              <p>Yes. We use paint-safe methods and premium products. If you have special requests, tell us when booking.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>What areas do you cover?</summary>
+            <div class="faq-body">
+              <p id="faqArea">High Desert and surrounding neighborhoods. If you are outside the area, message us and we will see what we can do.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="book">
+      <div class="container">
+        <div class="section-head">
+          <h2>Book</h2>
+          <p class="muted">Fast booking. No back-and-forth. Pick a time or text for a quote.</p>
+        </div>
+
+        <div class="grid book-grid">
+          <div class="book-card">
+            <h3>Option 1: Instant booking</h3>
+            <p class="muted">
+              If you use Calendly, Square, Acuity, or any scheduler, paste your embed link in <code>script.js</code>.
+              This box will show it automatically.
+            </p>
+
+            <div class="embed-wrap" id="bookingEmbed">
+              <div class="embed-placeholder">
+                <p><strong>Paste your booking link.</strong></p>
+                <p class="muted">Then this becomes a live calendar.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="book-card">
+            <h3>Option 2: Text for a quote</h3>
+            <p class="muted">Send:</p>
+            <ol class="steps">
+              <li>Year / make / model</li>
+              <li>2 photos outside</li>
+              <li>2 photos inside</li>
+              <li>Your address (or cross streets)</li>
+            </ol>
+
+            <div class="cta-stack">
+              <a class="btn primary" id="btnTextBook" href="#" data-action="text">Text now</a>
+              <a class="btn ghost" id="btnCallBook" href="#" data-action="call">Call</a>
+              <a class="btn ghost" id="btnEmailBook" href="#" data-action="email">Email</a>
+            </div>
+
+            <p class="tiny muted">By texting, you agree to receive messages about scheduling and service updates.</p>
+          </div>
+        </div>
+
+        <div class="contact-row" id="contact">
+          <div class="contact-card">
+            <h3>Contact</h3>
+            <p class="muted">If you have a weird schedule or a special vehicle, message us. We will figure it out.</p>
+            <ul class="contact-list">
+              <li><strong>Phone:</strong> <a id="phoneLink" href="#" data-action="call">(555) 555-5555</a></li>
+              <li><strong>Text:</strong> <a id="textLink" href="#" data-action="text">(555) 555-5555</a></li>
+              <li><strong>Email:</strong> <a id="emailLink" href="#" data-action="email">hello@highdesertautospa.com</a></li>
+            </ul>
+          </div>
+
+          <div class="contact-card">
+            <h3>Hours</h3>
+            <ul class="contact-list">
+              <li><strong>Mon to Sat:</strong> 8am to 6pm</li>
+              <li><strong>Sun:</strong> by request</li>
+            </ul>
+            <p class="muted">Early mornings available for recurring clients.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <a class="brand footer-brand" href="#top">
+          <img class="brand-mark" src="assets/hd_icon_round.png" alt="" />
+          <span class="brand-name">High Desert</span>
+        </a>
+        <p class="tiny muted">High Desert Auto Spa, luxury mobile detailing built for people who value their time.</p>
+      </div>
+
+      <div class="footer-right">
+        <a href="#services">Services</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#book" id="navBook">Book</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p class="tiny muted">© <span id="year"></span> High Desert. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <a class="floating-book" id="floatingBook" href="#book">Book now</a>
+
+</body>
+</html>
